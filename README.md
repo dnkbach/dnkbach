@@ -12,7 +12,7 @@
 # 👋 Hey, I'm Bachir
 ### Software Engineering Student · Dakar, Senegal 🇸🇳
 
-*Building the bridge between West Africa and the future of AI.*
+*Pray  Eat  Build  Sleep  *
 
 </div>
 
