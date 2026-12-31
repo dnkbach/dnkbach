@@ -30,8 +30,8 @@ Late nights are when I do my best work. ☀️🌙
 
 ## 🎯 What I'm Working On
 
-- 🔨 Sharpening my **C programming** and **Algorithms & Data Structures** foundations
-- 🌐 Learning **Full Stack Development** (HTML → CSS → JS → PHP → MySQL)
+- 🔨 Sharpening my **OOP WITH Java** and **Algorithms & Data Structures** foundations
+- 🌐 Learning **Full Stack Development** (HTML,CSS ,JS ,PHP ,MySQL)
 - 📡 Building networking knowledge with **DHCP,DNS,SSH**
 - Modeling Information Systems with UML Diagrams 
 
@@ -47,15 +47,13 @@ Late nights are when I do my best work. ☀️🌙
 ## 🗺️ The Bigger Picture
 
 My roadmap runs from frontend fundamentals all the way to AI research and startup work, under my future company **Diankha Industries Corp.**. The end goal isn't just personal success — it's bringing real AI-driven solutions to problems that matter in Senegal and across the African continent.
-
-Four pillars drive everything I want to achieve:
+Three pillars drive everything I want to achieve:
 
 | Pillar | Focus |
 |---|---|
 | 🤖 AI/ML Specialization | Neural networks, advanced algorithms |
-| 🌍 Cultural Ambassador | US–Africa academic collaboration |
 | 🚀 Entrepreneurship | AI applied to local challenges |
-| ✍️ Open Source & Research | Contributing in English to the global tech conversation |
+| ✍️ Open Source & Research | I will like to contribute in English to the global tech conversation |
 
 ---
 
@@ -74,7 +72,7 @@ Four pillars drive everything I want to achieve:
 
 ## 📫 Let's Connect
 
-I'm always open to collaborating on projects that blend tech with purpose — especially anything touching AI, education, or African development.
+I will like to collaborate on projects that blend tech with purpose — especially anything touching AI, education, or African development.
 
 > *"The best time to start was yesterday. The second best time is tonight at 10pm."*
 [![My GitCity Skyline](https://gitcity.natrajx.in/api/svg?u=YOUR_USERNAME)](https://gitcity.natrajx.in/YOUR_USERNAME)
